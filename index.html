@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Real-time Traffic Sign Recognition System</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="text-gray-800">
+
+    <div id="content-wrapper">
+
+        <nav class="sticky top-0 z-50 bg-white shadow-lg">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex justify-between items-center h-16">
+                    <a href="#home" class="flex items-center space-x-2">
+                        <i class="fas fa-traffic-light text-2xl text-blue-600"></i>
+                        <span class="text-xl font-bold text-gray-900">SignRecognition AI</span>
+                    </a>
+                    <div class="flex items-center space-x-6">
+                        <button id="theme-toggle" class="text-xl text-gray-500 hover:text-blue-600 transition duration-150">
+                            <span id="theme-icon">🌙</span>
+                        </button>
+                        
+                        <div class="hidden sm:ml-6 sm:flex sm:space-x-8">
+                            <a href="#home" class="text-gray-500 hover:text-blue-600 px-3 py-2 rounded-md text-sm font-medium transition duration-150">Home</a>
+                            <a href="#about" class="text-gray-500 hover:text-blue-600 px-3 py-2 rounded-md text-sm font-medium transition duration-150">About</a>
+                            <a href="#tech" class="text-gray-500 hover:text-blue-600 px-3 py-2 rounded-md text-sm font-medium transition duration-150">Technology</a>
+                            <a href="#dip-pipeline" class="text-gray-500 hover:text-blue-600 px-3 py-2 rounded-md text-sm font-medium transition duration-150">DIP Pipeline</a>
+                            <a href="#applications" class="text-gray-500 hover:text-blue-600 px-3 py-2 rounded-md text-sm font-medium transition duration-150">Applications</a>
+                            <a href="#limitations" class="text-gray-500 hover:text-blue-600 px-3 py-2 rounded-md text-sm font-medium transition duration-150">Limitations</a>
+                            <a href="#demo" class="text-gray-500 hover:text-blue-600 px-3 py-2 rounded-md text-sm font-medium transition duration-150">Live Demo</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+
+            <section id="home" class="text-center py-16 bg-white rounded-xl shadow-lg mb-12">
+                <h1 class="text-5xl font-extrabold text-blue-700 leading-tight">
+                    Real-time Traffic Sign Recognition System
+                </h1>
+                <p class="mt-4 text-xl text-gray-600 max-w-3xl mx-auto">
+                    Using Digital Image Processing & TensorFlow.js
+                </p>
+                <div class="mt-6 text-gray-700">
+                    <p class="font-semibold">SUJI SHARON J</p>
+                    <p class="text-sm">URK23EC1032</p>
+                </div>
+                <div class="mt-8 flex justify-center space-x-4">
+                    <a href="#about" class="px-6 py-3 bg-blue-600 text-white font-semibold text-lg rounded-full shadow-lg hover:bg-blue-700 transition duration-300 transform hover:scale-105">
+                        Learn More
+                    </a>
+                    <a href="#demo" id="launch-demo-btn" class="px-6 py-3 bg-white text-blue-600 border border-blue-600 font-semibold text-lg rounded-full shadow-lg hover:bg-blue-50 transition duration-300 transform hover:scale-105">
+                        Launch Live Demo
+                    </a>
+                </div>
+            </section>
+
+            <section id="about" class="py-12">
+                <h2 class="section-title text-3xl font-bold text-gray-800 mb-8">About This Project</h2>
+                <div class="bg-white p-6 md:p-8 rounded-xl shadow-md">
+                    <h3 class="text-2xl font-semibold text-blue-700 mb-4">Project Objective</h3>
+                    <p class="text-gray-600 mb-6">
+                        The primary goal of this project is to design and build a simple, efficient, and accessible system for recognizing traffic signs in real-time. By leveraging modern web technologies, the entire application runs directly in the user's browser, eliminating the need for a complex backend server and making it universally available on any device with a webcam.
+                    </p>
+                </div>
+            </section>
+            
+            <section id="tech" class="py-12">
+                <h2 class="section-title text-3xl font-bold text-gray-800 mb-8">Core Technology</h2>
+                <div class="grid lg:grid-cols-2 gap-8">
+                    <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-xl transition duration-300 border-t-4 border-indigo-500">
+                        <div class="flex items-center space-x-3 mb-4">
+                            <i class="fas fa-brain text-2xl text-indigo-500"></i>
+                            <h3 class="text-xl font-semibold text-indigo-700">Google's Teachable Machine</h3>
+                        </div>
+                        <p class="text-gray-600 mb-4">This project uses a model trained with Teachable Machine, a web-based tool that makes it easy to create machine learning models. The model was trained by providing hundreds of webcam images for each traffic sign class.</p>
+                    </div>
+                    <div class="bg-white p-6 rounded-xl shadow-md hover:shadow-xl transition duration-300 border-t-4 border-teal-500">
+                        <div class="flex items-center space-x-3 mb-4">
+                            <i class="fab fa-js-square text-2xl text-teal-500"></i>
+                            <h3 class="text-xl font-semibold text-teal-700">TensorFlow.js</h3>
+                        </div>
+                        <p class="text-gray-600 mb-4">This is the "engine" that runs the AI. TensorFlow.js is a powerful JavaScript library that executes the trained model directly in the browser, allowing for real-time predictions with zero server-side processing.</p>
+                    </div>
+                </div>
+            </section>
+
+             <section id="tech-stack" class="py-12">
+                <h2 class="section-title text-3xl font-bold text-gray-800 mb-8">Technology Stack</h2>
+                <div class="bg-white p-6 rounded-xl shadow-md">
+                    <div class="flex flex-wrap justify-around items-center gap-8">
+                        <span class="flex items-center text-gray-600"><i class="fas fa-brain mr-2 text-indigo-500"></i> Teachable Machine</span>
+                        <span class="flex items-center text-gray-600"><i class="fab fa-js-square mr-2 text-teal-500"></i> TensorFlow.js</span>
+                        <span class="flex items-center text-gray-600"><i class="fab fa-html5 mr-2 text-orange-500"></i> HTML5</span>
+                        <span class="flex items-center text-gray-600"><i class="fab fa-css3-alt mr-2 text-blue-500"></i> CSS3 (Tailwind)</span>
+                        <span class="flex items-center text-gray-600"><i class="fab fa-js mr-2 text-yellow-400"></i> JavaScript</span>
+                    </div>
+                </div>
+            </section>
+
+            <section id="dip-pipeline" class="py-12">
+                <h2 class="section-title text-3xl font-bold text-gray-800 mb-8">Image Processing Pipeline</h2>
+                <div class="bg-white p-6 md:p-8 rounded-xl shadow-md">
+                    <p class="text-gray-600 mb-8">
+                        While the AI model handles complex recognition, typical traffic sign systems involve several key Digital Image Processing steps before classification:
+                    </p>
+                    <div class="grid grid-cols-1 md:grid-cols-5 gap-4 items-start text-center">
+                        <div class="flex flex-col items-center p-3 rounded-lg bg-gray-50 dark:bg-gray-700 h-full">
+                            <i class="fas fa-camera text-3xl text-blue-500 mb-2 mt-2"></i>
+                            <h4 class="font-semibold text-sm">1. Acquisition</h4>
+                            <p class="text-xs text-gray-500 dark:text-gray-400 mt-1">Capturing the image (Webcam)</p>
+                        </div>
+                        <div class="text-2xl text-gray-400 dark:text-gray-500 hidden md:flex items-center justify-center h-full">➔</div>
+                        <div class="flex flex-col items-center p-3 rounded-lg bg-gray-50 dark:bg-gray-700 h-full">
+                            <i class="fas fa-magic text-3xl text-purple-500 mb-2 mt-2"></i>
+                            <h4 class="font-semibold text-sm">2. Preprocessing</h4>
+                            <p class="text-xs text-gray-500 dark:text-gray-400 mt-1">Noise reduction, Contrast enhancement, Color space conversion</p>
+                        </div>
+                        <div class="text-2xl text-gray-400 dark:text-gray-500 hidden md:flex items-center justify-center h-full">➔</div>
+                        <div class="flex flex-col items-center p-3 rounded-lg bg-gray-50 dark:bg-gray-700 h-full">
+                            <i class="fas fa-shapes text-3xl text-green-500 mb-2 mt-2"></i>
+                            <h4 class="font-semibold text-sm">3. Feature Extraction</h4>
+                            <p class="text-xs text-gray-500 dark:text-gray-400 mt-1">Identifying key edges, shapes, colors & textures (AI learns this implicitly)</p>
+                        </div>
+                        <div class="text-2xl text-gray-400 dark:text-gray-500 md:hidden text-center my-2">↓</div>
+                         <div class="text-2xl text-gray-400 dark:text-gray-500 hidden md:flex items-center justify-center h-full">➔</div>
+                        <div class="flex flex-col items-center p-3 rounded-lg bg-gray-50 dark:bg-gray-700 h-full">
+                            <i class="fas fa-brain text-3xl text-orange-500 mb-2 mt-2"></i>
+                            <h4 class="font-semibold text-sm">4. Classification</h4>
+                            <p class="text-xs text-gray-500 dark:text-gray-400 mt-1">Matching extracted features to known sign categories (AI Model)</p>
+                        </div>
+                        <div class="text-2xl text-gray-400 dark:text-gray-500 hidden md:flex items-center justify-center h-full">➔</div>
+                        <div class="flex flex-col items-center p-3 rounded-lg bg-gray-50 dark:bg-gray-700 h-full">
+                            <i class="fas fa-bullhorn text-3xl text-red-500 mb-2 mt-2"></i>
+                            <h4 class="font-semibold text-sm">5. Action/Output</h4>
+                            <p class="text-xs text-gray-500 dark:text-gray-400 mt-1">Displaying name, tip & speaking the result</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="applications" class="py-12">
+                <h2 class="section-title text-3xl font-bold text-gray-800 mb-8">Potential Applications</h2>
+                <div class="grid md:grid-cols-3 gap-6">
+                    <div class="bg-white p-4 rounded-lg shadow-md border-l-4 border-green-500">
+                        <h4 class="font-semibold text-green-700 mb-1 flex items-center"><i class="fas fa-car-side mr-2"></i> Driver Assistance</h4>
+                        <p class="text-sm text-gray-600">Real-time alerts for drivers in vehicles (ADAS).</p>
+                    </div>
+                    <div class="bg-white p-4 rounded-lg shadow-md border-l-4 border-purple-500">
+                        <h4 class="font-semibold text-purple-700 mb-1 flex items-center"><i class="fas fa-robot mr-2"></i> Autonomous Systems</h4>
+                        <p class="text-sm text-gray-600">Input data for self-driving car navigation.</p>
+                    </div>
+                    <div class="bg-white p-4 rounded-lg shadow-md border-l-4 border-yellow-500">
+                        <h4 class="font-semibold text-yellow-700 mb-1 flex items-center"><i class="fas fa-road mr-2"></i> Road Monitoring</h4>
+                        <p class="text-sm text-gray-600">Automated inventory and condition assessment of road signs.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="limitations" class="py-12">
+                <h2 class="section-title text-3xl font-bold text-gray-800 mb-8">System Limitations</h2>
+                <div class="bg-white p-6 rounded-xl shadow-md border-t-4 border-red-500">
+                     <p class="text-gray-600 mb-4">While effective in controlled tests, real-world performance can be influenced by several factors:</p>
+                     <ul class="list-disc list-inside text-gray-700 space-y-1 text-sm">
+                         <li><strong class="font-medium">Lighting Conditions:</strong> Performance may vary in very bright sunlight, low light, glare, or shadows.</li>
+                         <li><strong class="font-medium">Obstructions:</strong> Signs partially blocked by trees, other vehicles, or objects might not be detected accurately.</li>
+                         <li><strong class="font-medium">Sign Condition:</strong> Faded colors, physical damage, dirt, or non-standard sign designs can reduce recognition accuracy.</li>
+                         <li><strong class="font-medium">Camera Factors:</strong> Extreme angles, large distances, motion blur, or poor camera quality can impact performance.</li>
+                     </ul>
+                </div>
+            </section>
+
+            <section id="demo" class="py-12">
+                <h2 class="section-title text-3xl font-bold text-gray-800 mb-8">Live AI Recognition Demo</h2>
+                
+                <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+
+                    <div class="lg:col-span-2">
+                        <div class="bg-white dark:bg-gray-800 shadow-lg rounded-lg overflow-hidden border border-gray-200 dark:border-gray-700">
+                            <div class="p-4 border-b border-gray-200 dark:border-gray-700">
+                                <h3 class="text-lg font-semibold flex items-center"><i class="fas fa-video mr-3 text-blue-500"></i>Live Recognition Feed</h3>
+                            </div>
+                            <div id="video-container" class="bg-black flex items-center justify-center h-[480px]">
+                                <p id="webcam-status" class="text-gray-400 text-xl">Click "Launch Live Demo" to start webcam</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-1 space-y-6">
+                        <div id="detection-card" class="bg-white dark:bg-gray-800 shadow-lg rounded-lg border border-gray-200 dark:border-gray-700 border-b-4 border-gray-400 transition-all duration-300">
+                            <div class="p-4 border-b border-gray-200 dark:border-gray-700">
+                                <h3 class="text-lg font-semibold flex items-center"><i class="fas fa-eye mr-3 text-blue-500"></i>Current Detection</h3>
+                            </div>
+                            <div class="p-6 flex items-center justify-center flex-col h-48">
+                                <h1 id="prediction-output" class="text-4xl font-bold text-gray-400">...</h1>
+                                <p id="prediction-status" class="text-sm text-gray-500 mt-2">SYSTEM STANDBY</p>
+                                <p id="prediction-tip" class="prediction-tip-text text-center mt-3 text-lg font-medium"></p>
+                            </div>
+                        </div>
+
+                        <div class="bg-white dark:bg-gray-800 shadow-lg rounded-lg border border-gray-200 dark:border-gray-700">
+                            <div class="p-4 border-b border-gray-200 dark:border-gray-700">
+                                <h3 class="text-lg font-semibold flex items-center"><i class="fas fa-chart-bar mr-3 text-blue-500"></i>Confidence Scores</h3>
+                            </div>
+                            <div id="label-container" class="p-4 space-y-4 h-[285px] overflow-y-auto">
+                                <p class="text-sm text-gray-400">Waiting for model to load...</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-3">
+                        <div class="bg-white dark:bg-gray-800 shadow-lg rounded-lg border border-gray-200 dark:border-gray-700">
+                            <div class="p-4 border-b border-gray-200 dark:border-gray-700">
+                                <h3 class="text-lg font-semibold flex items-center"><i class="fas fa-terminal mr-3 text-blue-500"></i>Real-Time Detection Log</h3>
+                            </div>
+                            <div id="log-container" class="p-4 h-48 overflow-y-auto font-mono text-sm">
+                                <p class="text-gray-500">System log initialized. Click "Launch Live Demo" to start.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@latest/dist/tf.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@teachablemachine/image@latest/dist/teachablemachine-image.min.js"></script>
+    
+    <script src="script.js"></script>
+
+</body>
+</html>
